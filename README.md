@@ -7,7 +7,7 @@ Uma aplicação web simples e elegante para gerenciar tarefas e usar a técnica 
 ## 🚀 Funcionalidades
 
 ### 📝 Gerenciamento de Tarefas
-- **Adicionar tarefas**: Crie novas tarefas facilmente
+- **Adicionar tarefas**: Crie novaaas tarefas facilmente
 - **Marcar como concluída**: Clique no círculo para marcar/desmarcar
 - **Excluir tarefas**: Remova tarefas que não são mais necessárias
 - **Iniciar foco**: Clique no botão ⏱️ para iniciar o timer com uma tarefa específica
